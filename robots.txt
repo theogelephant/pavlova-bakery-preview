@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theogelephant.github.io/pavlova-bakery-preview/sitemap.xml
